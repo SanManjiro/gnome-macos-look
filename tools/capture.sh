@@ -21,7 +21,7 @@ GLib.timeout_add_seconds(10, loop.quit); loop.run()
 print((out.get('uri') or '').replace('file://', ''))
 PY
 )
-  [ -n "$f" ] && mv "$f" "$OUT/$1.png" && echo "OK $OUT/$1.png"
+  [ -n "$f" ] && magick "$f" -strip -quality 82 "$OUT/$1.jpg" && rm "$f" && echo "OK $OUT/$1.jpg"
 }
 shot bureau      "Va sur un bureau vide (dernier cercle en haut à gauche) et fais apparaître le dock."
 shot menu-pomme  "Clique sur la Pomme pour ouvrir son menu."

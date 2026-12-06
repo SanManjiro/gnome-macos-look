@@ -3,7 +3,11 @@
 Un bureau GNOME 50 qui ressemble à macOS (Tahoe), réglé pour un **petit écran 1366x768**.
 Testé sur Ubuntu 26.04, session « Ubuntu » sous Wayland.
 
-<!-- captures : lancer tools/capture.sh, puis remettre les images ici -->
+![Bureau](screenshots/bureau.jpg)
+
+| Menu Pomme | Réglages rapides | Fichiers |
+|---|---|---|
+| ![Menu Pomme](screenshots/menu-pomme.jpg) | ![Réglages rapides](screenshots/reglages.jpg) | ![Fichiers](screenshots/fenetres.jpg) |
 
 ## Ce que tu obtiens
 
