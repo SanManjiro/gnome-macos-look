@@ -3,7 +3,10 @@
 set -euo pipefail
 OUT="$(cd "$(dirname "$0")/.." && pwd)/screenshots"; mkdir -p "$OUT"
 shot() {  # $1 = nom du fichier, $2 = consigne
-  notify-send -t 7000 "Capture « $1 » dans 8 s" "$2"; sleep 8
+  id=$(notify-send -p -t 6000 "Capture « $1 » dans 8 s" "$2"); sleep 7
+  # ferme la notification pour qu'elle ne soit pas sur la capture
+  gdbus call --session --dest org.freedesktop.Notifications --object-path /org/freedesktop/Notifications \
+    --method org.freedesktop.Notifications.CloseNotification "$id" >/dev/null; sleep 1
   f=$(python3 -I - <<'PY'
 import gi
 gi.require_version('Gio', '2.0')
@@ -26,5 +29,5 @@ PY
 shot bureau      "Va sur un bureau vide (dernier cercle en haut à gauche) et fais apparaître le dock."
 shot menu-pomme  "Clique sur la Pomme pour ouvrir son menu."
 shot reglages    "Ferme le menu, puis appuie sur Super+S pour ouvrir les réglages rapides."
-shot fenetres    "Ferme les réglages. Ouvre Fichiers ou Thunar et Firefox sur un contenu sans données privées."
+shot fenetres    "Ferme les réglages. Ouvre Fichiers dans un dossier sans données privées (ex. : Musique), et Firefox."
 notify-send "Captures terminées" "$OUT"
