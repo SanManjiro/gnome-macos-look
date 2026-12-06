@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.vibrance-keke" path="/org/gnome/shell/extensions/vibrance-keke/">
+    <key name="amount" type="d">
+      <range min="0.0" max="4.0"/>
+      <default>2.2</default>
+      <summary>Saturation (1.0 = normal, 2.2 = comme Hyprland)</summary>
+    </key>
+  </schema>
+</schemalist>

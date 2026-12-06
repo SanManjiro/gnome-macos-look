@@ -1,0 +1,6 @@
+{
+  "uuid": "macos-panel@keke-karmel",
+  "name": "macOS panel layout",
+  "description": "Horloge à droite, batterie avant le Wi-Fi, pourcentage à gauche de l'icône.",
+  "shell-version": ["50"]
+}

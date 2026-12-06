@@ -1,0 +1,15 @@
+/* Ajouts à la fin de ~/.themes/MacTahoe-Dark/gnome-shell/gnome-shell.css (écran 1366x768) */
+.quick-settings { padding: 12px !important; padding-top: 6px !important; border-radius: 22px !important; margin-left: 12px !important; margin-bottom: 12px !important; }
+.quick-settings-grid { spacing-rows: 8px; spacing-columns: 8px; }
+.quick-toggle, .quick-toggle-has-menu { min-height: 32px; }
+.quick-toggle { padding: 6px !important; }
+.quick-toggle:ltr > StBoxLayout { padding-left: 12px; }
+.quick-slider { min-height: 32px; padding: 6px !important; border-radius: 18px; }
+.quick-settings .icon-button, .quick-settings .button { padding: 5px; }
+.popup-menu-item { padding: 4px 8px; }
+/* barre du haut fine, style macOS */
+#panel { height: 24px !important; }
+#panel .panel-button { -natural-hpadding: 8px; -minimum-hpadding: 6px; border-width: 2px !important; }
+#panel .panel-button .system-status-icon { padding: 2px; }
+#panel Gjs_ui_panel_QuickSettings.panel-button .system-status-icon { margin: 0 3px !important; }
+#panel .panel-button.clock-display .clock { padding: 0 4px 0 8px !important; }

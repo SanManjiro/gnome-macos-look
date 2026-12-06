@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Profil de session GNOME (look macOS)
+Exec=@HOME@/.local/bin/session-profile.sh gnome
+OnlyShowIn=GNOME;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

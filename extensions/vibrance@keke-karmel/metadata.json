@@ -1,0 +1,8 @@
+{
+  "uuid": "vibrance@keke-karmel",
+  "name": "Vibrance",
+  "description": "Saturation de tout l'écran, même formule que le shader Hyprland vibrance.glsl.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.vibrance-keke",
+  "version": 1
+}
